@@ -53,3 +53,15 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# VS Code
+.vscode/
+*.log
+
+# build
+/build/
+book_c/build/
+
+# other
+git.txt
+*.txt
